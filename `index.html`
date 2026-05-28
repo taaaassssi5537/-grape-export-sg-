@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日本産プレミアムブドウ輸出 | シンガポール富裕層向け</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap');
+        
+        * {
+            font-family: 'Noto Serif JP', serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.85) 0%, rgba(30, 41, 59, 0.85) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://d2xsxph8kpxj0f.cloudfront.net/310519663706331816/VFkTQesjb2VCrwpntWtAD3/hero-grapes-czHu2P798xmMugTFPrYo8Q.webp');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.3;
+            z-index: 0;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 10;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-premium {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            border: 1px solid #e5e7eb;
+            transition: all 0.3s ease;
+        }
+        
+        .card-premium:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border-color: #d4af37;
+        }
+        
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+            margin: 4rem 0;
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+        }
+        
+        .cta-button {
+            background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+            color: #1f2937;
+            font-weight: 600;
+            padding: 14px 32px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
+        }
+        
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .roadmap-timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+        
+        .roadmap-item {
+            display: flex;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        .roadmap-marker {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            flex-shrink: 0;
+            margin-right: 2rem;
+            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+        }
+        
+        .roadmap-content {
+            flex: 1;
+            padding: 1.5rem;
+            background: #f8f9fa;
+            border-left: 2px solid #d4af37;
+            border-radius: 4px;
+        }
+        
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .gallery-item {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.2);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-md z-50 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl">🍇</span>
+                    <span class="font-bold text-lg">Premium Grapes SG</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#market" class="text-gray-700 hover:text-gray-900">市場分析</a>
+                    <a href="#strategy" class="text-gray-700 hover:text-gray-900">戦略</a>
+                    <a href="#roadmap" class="text-gray-700 hover:text-gray-900">ロードマップ</a>
+                    <a href="#contact" class="text-gray-700 hover:text-gray-900">お問い合わせ</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section pt-32 pb-20 text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 hero-content">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                        日本産<br><span class="gradient-text">プレミアムブドウ</span><br>シンガポール輸出
+                    </h1>
+                    <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                        シンガポール富裕層向けに、最高品質の日本産ブドウ（マスカット・巨峰）を輸出するビジネスプラン。贈答文化が根付く市場で、プレミアム戦略により高い利益率を実現します。
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#strategy" class="cta-button text-center">ビジネス戦略を見る</a>
+                        <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition text-center">お問い合わせ</a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663706331816/VFkTQesjb2VCrwpntWtAD3/hero-grapes-czHu2P798xmMugTFPrYo8Q.webp" alt="Premium Japanese Grapes" class="rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Overview -->
+    <section id="market" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">シンガポール市場の機会</h2>
+                <p class="text-xl text-gray-600">富裕層向けプレミアムフルーツ市場の成長</p>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number">5.6M</div>
+                    <p class="text-gray-600 mt-2">シンガポール人口</p>
+                    <p class="text-sm text-gray-500">高い購買力を持つ富裕層が集中</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">↑35%</div>
+                    <p class="text-gray-600 mt-2">日本産果物需要増</p>
+                    <p class="text-sm text-gray-500">過去3年間の成長率</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">$8,000+</div>
+                    <p class="text-gray-600 mt-2">1房あたりの価格</p>
+                    <p class="text-sm text-gray-500">高級ブドウの贈答品市場</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">365日</div>
+                    <p class="text-gray-600 mt-2">贈答需要</p>
+                    <p class="text-sm text-gray-500">通年の購買機会</p>
+                </div>
+            </div>
+
+            <div class="section-divider"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <div class="card-premium p-8 rounded-lg">
+                    <div class="feature-icon mb-4">🎁</div>
+                    <h3 class="text-xl font-bold mb-3">贈答文化</h3>
+                    <p class="text-gray-600">シンガポール社会では贈答が重要な文化。高級ブドウは最適なギフト選択肢。</p>
+                </div>
+                <div class="card-premium p-8 rounded-lg">
+                    <div class="feature-icon mb-4">💎</div>
+                    <h3 class="text-xl font-bold mb-3">プレミアム志向</h3>
+                    <p class="text-gray-600">富裕層は品質と希少性を重視。日本産ブドウのブランド価値は高い。</p>
+                </div>
+                <div class="card-premium p-8 rounded-lg">
+                    <div class="feature-icon mb-4">🌟</div>
+                    <h3 class="text-xl font-bold mb-3">販売チャネル</h3>
+                    <p class="text-gray-600">日系百貨店、高級スーパー、オンラインプラットフォームで確立された流通。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <secti
